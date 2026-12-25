@@ -5,4 +5,8 @@ public class CartService {
         int sum = price * count;
         return sum - sum * DISCOUNT / 100;
     }
+
+    public int deliveryCost(int total) {
+        return total >= 5000 ? 0 : 1000;
+    }
 }

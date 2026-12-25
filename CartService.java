@@ -1,5 +1,5 @@
 public class CartService {
-    static final int DISCOUNT = 10;
+    static final int DISCOUNT = 50;
 
     public int calculateTotal(int price, int count) {
         int sum = price * count;
